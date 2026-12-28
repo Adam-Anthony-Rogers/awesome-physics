@@ -71,6 +71,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Condensed Matter & Materials Science
 
+- [Hidden information in a global energy record](https://github.com/Adam-Anthony-Rogers/hidden-information-in-a-global-energy-record) – An Ising ring case study with Python checks comparing energy snapshots and counts of changes between readings.
 - [Materials Project](https://materialsproject.org/) – Open database of material properties from ab initio calculations.
 - [Quantum ESPRESSO](https://www.quantum-espresso.org/) – Integrated suite for electronic-structure calculations.
 - [VASP](https://www.vasp.at/) – First-principles simulation package for materials modeling.
